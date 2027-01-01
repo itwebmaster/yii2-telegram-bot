@@ -1,0 +1,22 @@
+{
+    "name": "itwebmaster/yii2-bot-telegram",
+    "description": "bot telegram",
+    "type": "yii2-extension",
+    "keywords": ["yii2","extension"],
+    "license": "LGPL-3.0+",
+    "authors": [
+        {
+            "name": "Akbar Joudi",
+            "email": "akbar.joody@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "aki\\telegram\\": ""
+        }
+    }
+}
